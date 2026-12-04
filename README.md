@@ -87,4 +87,4 @@ Discord : https://discord.gg/w5DPzjAfUt
 ## License
 This project is licensed [Apache 2.0 License](https://github.com/Northden-Studios/Catalyst/blob/main/LICENSE)
 
-2021 - 2025 Northden Studios ®️ All Right Reserved
+2021 - 2027 Northden Studios ®️ All Right Reserved
