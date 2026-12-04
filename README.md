@@ -53,9 +53,9 @@ Catalyst is a Discord bot project focused on personal or community servers, with
 - ``/support`` use support commands to view support (ex. documentation or help)
 
 ## Requirements to install
-- Node.js (minimum v21.5.0)
-- npm (JavaScript Package Manager)
-- Discord.js
+- Node.js (minimum v24.4.1)
+- Bun
+- Discord.js (Latest version are more greater and better)
 - Kazagumo
 - Shoukaku
 
@@ -66,9 +66,16 @@ Catalyst is a Discord bot project focused on personal or community servers, with
 | ❌ | 1.0.4 | 21.5.0 | Edge Yarnfield | Stable | 30 June 2025 | 3 January 2026 |
 | ❌ | 1.1.3 | 24.4.1 | Castle Ignite | Stable | 12 August 2025 | 13 March 2026 |
 | :white_check_mark: | 1.2.5 | 24.4.1 | Midnight Embark | Stable | 6 October 2025 | 1 July 2027 |
-| :white_check_mark: | 1.3.2 | 24.4.1 | Snowfield Tenma | Stable | TBA December 2026 | 29 December 2027 |
+| :white_check_mark: | 1.2.6 | 24.4.1 | Elevate Phaeton | Stable | 15 January 2026 | 2 February 2027 |
+| :white_check_mark: | 1.2.8 | 24.4.1 | Elevate Phaeton Refresh | Stable | 22 May 2026 | 1 April 2027 |
+| :white_check_mark: | 1.3.0 | 24.4.1 | Costral Emerging | Stable | 23 August 2026 | 5 September 2027 |
+| :white_check_mark: | 1.3.1 | 26.12.1 | Costral Emerging Refresh | Stable | 14 October 2026 | 21 November 2027 |
+| :white_check_mark: | 1.3.2 | 26.12.1 | Snowfield Tenma | Stable | TBA December 2026 | Q2 2028 |
 
-If you want a pre-build version, you can change the branch into development to get early feature release.
+
+
+If you want a pre-build version, you can switch from stable branch into development to get early feature release.\
+Per 10 December 2026, Northden suggested to switch from Node 24.4.1 to 26.12.1 for security reason. 
 
 ## Installation
 1. Clone this project
@@ -76,9 +83,9 @@ If you want a pre-build version, you can change the branch into development to g
 3. Configure the file on ``./config.json``
 4. Insert your Token Bot to Connect the bot
 5. Save file ``./config.json``
-6. Open the terminal and type ``node deploy-commands.js`` to creating slash commands
+6. Open the terminal and type ``bun run deploy`` to creating slash commands
 7. Waiting the commands all load properly
-8. After that type ``node index.js`` to start your bot
+8. After that type ``bun run start`` to start your bot
 9. Voila! The Bot is ready to use
 
 ## Support this project
